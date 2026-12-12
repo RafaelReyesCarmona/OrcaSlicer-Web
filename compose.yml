@@ -9,8 +9,8 @@ services:
       - TZ=Europe/Madrid
     shm_size: "1gb"
     ports:
-      - "127.0.0.1:4000:3000"
-      - "127.0.0.1:4001:3001"
+      - "127.0.0.1:3000:3000"
+      - "127.0.0.1:3001:3001"
     volumes:
       - ./config:/config
     restart: unless-stopped
